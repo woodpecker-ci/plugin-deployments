@@ -1,9 +1,10 @@
 # Changelog
 
-## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-11-22
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-09
 
 ### 📦️ Dependency
 
+- Update go toolchain directive to v1.27.5 [[#230](https://github.com/woodpecker-ci/plugin-deployments/pull/230)]
 - Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#229](https://github.com/woodpecker-ci/plugin-deployments/pull/229)]
 - Update golang deps non-major [[#228](https://github.com/woodpecker-ci/plugin-deployments/pull/228)]
 - Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.0 [[#227](https://github.com/woodpecker-ci/plugin-deployments/pull/227)]
