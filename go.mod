@@ -8,7 +8,7 @@ require (
 	codeberg.org/woodpecker-plugins/go-plugin v1.3.0
 	github.com/google/go-github/v81 v81.0.0
 	github.com/rs/zerolog v1.35.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	github.com/xanzy/go-gitlab v0.115.0
 	golang.org/x/oauth2 v0.38.0
 )
