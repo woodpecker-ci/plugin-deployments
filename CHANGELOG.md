@@ -1,9 +1,11 @@
 # Changelog
 
-## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-09
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-12
 
 ### 📦️ Dependency
 
+- Update module github.com/urfave/cli/v3 to v3.15.0 [[#231](https://github.com/woodpecker-ci/plugin-deployments/pull/231)]
+- Update pre-commit non-major [[#232](https://github.com/woodpecker-ci/plugin-deployments/pull/232)]
 - Update go toolchain directive to v1.27.5 [[#230](https://github.com/woodpecker-ci/plugin-deployments/pull/230)]
 - Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#229](https://github.com/woodpecker-ci/plugin-deployments/pull/229)]
 - Update golang deps non-major [[#228](https://github.com/woodpecker-ci/plugin-deployments/pull/228)]
