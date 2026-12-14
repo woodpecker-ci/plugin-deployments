@@ -1,9 +1,10 @@
 # Changelog
 
-## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-12
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-14
 
 ### 📦️ Dependency
 
+- Update module github.com/urfave/cli/v3 to v3.15.2 [[#233](https://github.com/woodpecker-ci/plugin-deployments/pull/233)]
 - Update module github.com/urfave/cli/v3 to v3.15.0 [[#231](https://github.com/woodpecker-ci/plugin-deployments/pull/231)]
 - Update pre-commit non-major [[#232](https://github.com/woodpecker-ci/plugin-deployments/pull/232)]
 - Update go toolchain directive to v1.27.5 [[#230](https://github.com/woodpecker-ci/plugin-deployments/pull/230)]
