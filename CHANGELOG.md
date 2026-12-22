@@ -1,9 +1,10 @@
 # Changelog
 
-## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-19
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-22
 
 ### 📦️ Dependency
 
+- Update module github.com/urfave/cli/v3 to v3.16.1 [[#236](https://github.com/woodpecker-ci/plugin-deployments/pull/236)]
 - Update pre-commit hook hadolint/hadolint to v2.17.0 [[#235](https://github.com/woodpecker-ci/plugin-deployments/pull/235)]
 - Update module github.com/urfave/cli/v3 to v3.16.0 [[#234](https://github.com/woodpecker-ci/plugin-deployments/pull/234)]
 - Update module github.com/urfave/cli/v3 to v3.15.2 [[#233](https://github.com/woodpecker-ci/plugin-deployments/pull/233)]
