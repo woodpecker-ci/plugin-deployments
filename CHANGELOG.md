@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-25
+
+### 📦️ Dependency
+
+- Update module github.com/urfave/cli/v3 to v3.16.3 [[#238](https://github.com/woodpecker-ci/plugin-deployments/pull/238)]
+- Update module github.com/urfave/cli/v3 to v3.16.2 [[#237](https://github.com/woodpecker-ci/plugin-deployments/pull/237)]
+- Update module github.com/urfave/cli/v3 to v3.16.1 [[#236](https://github.com/woodpecker-ci/plugin-deployments/pull/236)]
+- Update pre-commit hook hadolint/hadolint to v2.17.0 [[#235](https://github.com/woodpecker-ci/plugin-deployments/pull/235)]
+- Update module github.com/urfave/cli/v3 to v3.16.0 [[#234](https://github.com/woodpecker-ci/plugin-deployments/pull/234)]
+- Update module github.com/urfave/cli/v3 to v3.15.2 [[#233](https://github.com/woodpecker-ci/plugin-deployments/pull/233)]
+- Update module github.com/urfave/cli/v3 to v3.15.0 [[#231](https://github.com/woodpecker-ci/plugin-deployments/pull/231)]
+- Update pre-commit non-major [[#232](https://github.com/woodpecker-ci/plugin-deployments/pull/232)]
+- Update go toolchain directive to v1.27.5 [[#230](https://github.com/woodpecker-ci/plugin-deployments/pull/230)]
+- Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#229](https://github.com/woodpecker-ci/plugin-deployments/pull/229)]
+- Update golang deps non-major [[#228](https://github.com/woodpecker-ci/plugin-deployments/pull/228)]
+- Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.0 [[#227](https://github.com/woodpecker-ci/plugin-deployments/pull/227)]
+- Update go toolchain directive to v1.27.3 [[#226](https://github.com/woodpecker-ci/plugin-deployments/pull/226)]
+- Update pre-commit hook golangci/golangci-lint to v2.15.0 [[#224](https://github.com/woodpecker-ci/plugin-deployments/pull/224)]
+- Update golang deps non-major [[#223](https://github.com/woodpecker-ci/plugin-deployments/pull/223)]
+- Update module github.com/urfave/cli/v3 to v3.14.0 [[#221](https://github.com/woodpecker-ci/plugin-deployments/pull/221)]
+
 ## [0.2.2](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.2) - 2026-09-26
 
 ### ❤️ Thanks to all contributors! ❤️
