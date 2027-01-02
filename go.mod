@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	codeberg.org/woodpecker-plugins/go-plugin v1.3.0
 	github.com/google/go-github/v81 v81.0.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/urfave/cli/v3 v3.17.1
 	github.com/xanzy/go-gitlab v0.115.0
 	golang.org/x/oauth2 v0.38.0
@@ -18,7 +18,7 @@ require (
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
 	github.com/hashicorp/go-retryablehttp v0.7.7 // indirect
 	github.com/joho/godotenv v1.5.1 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	golang.org/x/net v0.59.0 // indirect
 	golang.org/x/sys v0.48.0 // indirect
