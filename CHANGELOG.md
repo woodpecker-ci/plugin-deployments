@@ -1,9 +1,11 @@
 # Changelog
 
-## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2026-12-28
+## [0.2.3](https://github.com/woodpecker-ci/plugin-deployments/releases/tag/0.2.3) - 2027-01-02
 
 ### 📦️ Dependency
 
+- Update pre-commit hook hadolint/hadolint to v2.20.0 [[#243](https://github.com/woodpecker-ci/plugin-deployments/pull/243)]
+- Update module github.com/rs/zerolog to v1.36.0 [[#242](https://github.com/woodpecker-ci/plugin-deployments/pull/242)]
 - Update module github.com/urfave/cli/v3 to v3.17.1 [[#241](https://github.com/woodpecker-ci/plugin-deployments/pull/241)]
 - Update module github.com/urfave/cli/v3 to v3.17.0 [[#240](https://github.com/woodpecker-ci/plugin-deployments/pull/240)]
 - Update module github.com/urfave/cli/v3 to v3.16.3 [[#238](https://github.com/woodpecker-ci/plugin-deployments/pull/238)]
